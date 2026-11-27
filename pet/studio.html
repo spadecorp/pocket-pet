@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'"><title>Pocket Pet</title><link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="studio.css"></head><body>
+<header><img class="wordmark" src="assets/icon.png" alt="Pocket Pet dog"><span class="appname">Pocket Pet</span></header>
+<main><section class="preview">
+<div class="over">COMPANION PREVIEW</div><h1 id="title">Pocket Pet</h1><div id="identity">Starter companion</div>
+<div id="stage"><i class="corner one"></i><i class="corner two"></i><canvas id="pet" aria-label="Animated pet preview"></canvas><span class="state" id="state">Breathing</span></div>
+<div class="strip"><div><label>PHOTO PALETTE</label><div id="palette"></div></div><div><label>IDLE ROUTINE</label><div id="moods"></div></div></div>
+<h2>Try a reaction</h2><div id="actions"></div>
+</section><section class="settings"><div class="over">PET STUDIO</div><h2 class="hero">Make it yours<span>.</span></h2>
+<label for="name">Pet name</label><input id="name" maxlength="30" value="Pocket Pet">
+<div class="row"><h2>Pet photos</h2><span id="count">0 / 8</span></div>
+<p>Your dog is ready to bring to the desktop. To use your own pet, add a clear full-body photo. You can add up to seven more photos.</p>
+<button id="upload" class="upload"><strong>＋ &nbsp; Add photos</strong><small>or drop them here · JPG, PNG, WebP</small></button><input type="file" id="files" accept="image/png,image/jpeg,image/webp" multiple hidden>
+<div id="photos"></div>
+<button id="useStarter" class="quiet full" hidden>Use default dog</button>
+<div id="detail" hidden><div class="row"><strong id="role"></strong><button id="remove" class="textbtn">Remove</button></div><div class="row"><label for="cue">Photo activity</label><select id="cue"></select></div><button id="asAvatar" class="quiet">Use as avatar</button></div>
+<div class="row line"><label for="style">Avatar style</label><select id="style"><option value="photo">Photo cutout</option><option value="pixel">Pixel pet</option></select></div>
+<button id="refine" class="quiet full" hidden>Refine cutout &amp; motion points</button>
+<div class="row line"><label for="sizeSlide">Desktop pet width</label><div class="size-value"><input id="sizeValue" aria-label="Custom desktop pet width" type="number" min="64" max="800" step="1" value="148"> px</div></div>
+<input id="sizeSlide" type="range" min="64" max="800" step="1" value="148">
+<button id="launch"  class="primary">Bring to desktop <b>↗</b></button>
+<div id="msg" role="status" aria-live="polite"></div>
+</section></main>
+<dialog id="editor"><h2>Refine your avatar</h2><p id="hint"></p><div id="mat"><canvas id="mask"></canvas></div>
+<div class="tools" id="brushes"></div><div class="row"><label for="brushsize">Brush size</label><input type="range" id="brushsize" min="2" max="55" value="16"><button id="undo">Undo</button></div>
+<label class="check"><input type="checkbox" id="tail" checked> Animate visible tail</label>
+<div class="row"><button id="cancel">Cancel</button><button id="accept" class="primary">Apply changes</button></div></dialog>
+<script src="bark.js"></script><script src="actions.js"></script><script src="starter-refs.js"></script><script src="nap.js"></script><script src="motion.js"></script><script src="photos.js"></script><script src="studio.js"></script></body></html>

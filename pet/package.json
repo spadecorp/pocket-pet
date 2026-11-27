@@ -1,0 +1,1 @@
+{"name":"pocket-pet","productName":"Pocket Pet","version":"0.1.4","private":true,"description":"A little desktop companion made from your pet's photo.","main":"main.js","scripts":{"start":"electron ."},"devDependencies":{"electron":"45.5.0"}}
